@@ -1,0 +1,8 @@
+
+{
+  "name": "Belleville Dental - Excellence in Oral Health",
+  "description": "A modern, patient-focused dental clinic portal featuring service information, patient education, and a smart dental assistant powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
